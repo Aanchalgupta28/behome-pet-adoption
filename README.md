@@ -19,7 +19,7 @@ A practice project where I learned to build and fix layouts on my own.
 - Hover effects were shifting the layout, so I replaced font-size changes with transitions.
 
 ## Live demo
-https://aanchalgupta28.github.io/behome-pet-adoption/
+https://behome-pet-adoption.netlify.app/
 
 ## What's next
 - Add a mobile menu (I built a CSS-only one in another project)
